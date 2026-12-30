@@ -93,7 +93,7 @@ cinderella-hdl/
 
 ## Quick Start (Frontend Prototype)
 
-Requires **Python 3.10+**.
+Requires **Python 3.11+**.
 
 ```bash
 python -m cinderellahdl.frontend
